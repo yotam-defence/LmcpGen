@@ -24,7 +24,8 @@ INCDIR  := -I.
 
 DEPS	:= avtas/lmcp/Object.h 
 
-COMOPTS := -fPIC -std=c++11 -Wall
+CXXSTD ?= c++20
+COMOPTS := -fPIC -std=$(CXXSTD) -Wall
 
 DEFINES := -DLINUX
 
