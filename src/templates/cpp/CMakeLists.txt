@@ -18,10 +18,10 @@ else()
     target_compile_definitions( ${LIB}
         PUBLIC  "LINUX"
     )
-    target_compile_options( ${LIB}
-        PUBLIC  "-std=c++11"
-    )
 endif()
+
+# minimum standard only, so a parent project can select a newer one
+target_compile_features( ${LIB} PUBLIC cxx_std_11 )
 
 target_include_directories( ${LIB}
     PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}"
