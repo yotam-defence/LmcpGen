@@ -349,7 +349,7 @@ public class CppMethods {
             // Scalar
             if (!st.fields[i].isArray) {
                 // get method
-                str += ws + type + (st.fields[i].isStruct ? "* const" : "")
+                str += ws + type + (st.fields[i].isStruct ? "*" : "")
                         + " get" + name2 + "(void) " + (st.fields[i].isStruct ? "" : "const ") + "{ return " + name + "; }\n";
                 // set method (declaration only)
                 str += ws + st.name + "& set" + name2 + "(const " + type + (st.fields[i].isStruct ? "* const" : "") + " val);\n";

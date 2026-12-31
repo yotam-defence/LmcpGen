@@ -28,9 +28,9 @@ namespace avtas {
 
         Factory::Factory(void) { }
 
-        Factory::Factory(const Factory & that) { }
+        Factory::Factory(const Factory & /*that*/) { }
 
-        Factory & Factory::operator=(const Factory & that)
+        Factory & Factory::operator=(const Factory & /*that*/)
         {
             return *this;
         }

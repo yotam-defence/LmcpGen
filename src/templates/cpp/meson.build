@@ -13,7 +13,7 @@ cpp = meson.get_compiler('cpp')
 
 if cpp.get_id() != 'msvc'
   cpp_args_lmcp += [
-    '-std=c++11',
+    '-std=c++20',
     '-Wall',
   ]
 endif
