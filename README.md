@@ -70,7 +70,7 @@ command line options are as follows:
  - `-mdm <filename>` path to the MDM XML file.  Multiple MDMs can be specified by repeating the -mdm tag.
  - `-mdmdir <directory path>` to directory containing multiple MDM XML files. Can be used multiple times to specify multiple directories.
  - `-java` Adds proper template and method name for Java output.
- - `-cpp` Adds proper template and method name for C++ output. Note: creates c++11 compatible code; the generated Makefile and meson.build compile it as C++20.
+ - `-cpp` Adds proper template and method name for C++ output. Note: creates c++11 compatible code; the generated Makefile, meson.build and CMakeLists.txt compile it as C++20 (CMake keeps a CMAKE_CXX_STANDARD that is already set).
  - `-cs` Adds proper template and method name for C# output.
  - `-py` Adds proper template and method name for Python output.
  - `-jl` Adds proper template and method name for Julia output. 
