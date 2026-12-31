@@ -29,16 +29,16 @@ namespace lmcp {
       virtual ~Object(void) {}
 
       // Equals operators
-      bool operator==(const Object & that) { return true; };
-      bool operator!=(const Object & that) { return false; };
+      bool operator==(const Object & /*that*/) { return true; };
+      bool operator!=(const Object & /*that*/) { return false; };
 
       // Serializes calling object into a ByteBuffer.
       // To be implemented by subclass.
-      virtual void pack(ByteBuffer & buf) const {}
+      virtual void pack(ByteBuffer & /*buf*/) const {}
 
       // Deserializes ByteBuffer into calling object.
       // To be implemented by subclass.
-      virtual void unpack(ByteBuffer & buf) {}
+      virtual void unpack(ByteBuffer & /*buf*/) {}
 
       // Returns packed size, in bytes, of the object
       // To be implemented by subclass.
@@ -46,11 +46,11 @@ namespace lmcp {
 
       // Prints the object contents in a human readable format to a string.
       // To be implemented by subclass.
-      virtual std::string toString(int32_t depth=0) const { return ""; }
+      virtual std::string toString(int32_t /*depth*/=0) const { return ""; }
 
       // Prints the Object contents as an XML String.
       // To be implemented by subclass.
-      virtual std::string toXML(int32_t depth =0) { return ""; }
+      virtual std::string toXML(int32_t /*depth*/ =0) { return ""; }
 
       // Returns the object type id corresponding to MDM
       // To be implemented by subclass.
@@ -86,10 +86,10 @@ namespace lmcp {
       Object(void) {}
 
       // Copy Constructor
-      Object(const Object & that) {};
+      Object(const Object & /*that*/) {};
 
       // Assignment Operator
-      Object & operator=(const Object & that) { return *this; }
+      Object & operator=(const Object & /*that*/) { return *this; }
    };
 
 } // end namespace lmcp

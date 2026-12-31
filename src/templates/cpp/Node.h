@@ -73,13 +73,13 @@ namespace lmcp {
         bool remove(Node* node);
 
         /* convenience methods to get node text value */
-        int32_t getInt(int32_t defaultVal) { return atoi(getText().c_str()); }
+        int32_t getInt(int32_t /*defaultVal*/) { return atoi(getText().c_str()); }
 	
-        int64_t getLong(int64_t defaultVal) { return atoll(getText().c_str()); }
+        int64_t getLong(int64_t /*defaultVal*/) { return atoll(getText().c_str()); }
 	
-        float getFloat(float defaultVal) { return static_cast<float>(atof(getText().c_str())); }
+        float getFloat(float /*defaultVal*/) { return static_cast<float>(atof(getText().c_str())); }
 	
-        double getDouble(double defaultVal) { return atof(getText().c_str()); }
+        double getDouble(double /*defaultVal*/) { return atof(getText().c_str()); }
 	
         bool getBool(bool defaultVal) {
             std::string text = getText();

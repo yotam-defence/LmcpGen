@@ -26,9 +26,9 @@
 
         -<series_name>-Factory::-<series_name>-Factory(void) { }
 
-        -<series_name>-Factory::-<series_name>-Factory(const -<series_name>-Factory & that) { }
+        -<series_name>-Factory::-<series_name>-Factory(const -<series_name>-Factory & /*that*/) { }
 
-        -<series_name>-Factory & -<series_name>-Factory::operator=(const -<series_name>-Factory & that)
+        -<series_name>-Factory & -<series_name>-Factory::operator=(const -<series_name>-Factory & /*that*/)
         {
             return *this;
         }
